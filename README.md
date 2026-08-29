@@ -26,11 +26,11 @@
 
 ### 🚀 About Me
 
-- 🔭 **WAP (WhatsApp Automation Platform)'s** Specialist
-- 🌱 Learning: *(add what you're currently learning)*
-- 💬 Ask me about: Node.js, Express, MongoDB, REST APIs
-- 📫 Reach me: *(email / LinkedIn)*
-- ⚡ Fun fact: *(add something personal)*
+- **WAP (WhatsApp Automation Platform)'s** Specialist
+- Learning: *Telegram backend and bots*
+- Ask me about: Node.js, Express, MongoDB, Python, JS, REST APIs and much more
+- Reach me: *hi-there@maomaonsk.com*
+- Fun fact: *Nothing in particular*
 
 ---
 
