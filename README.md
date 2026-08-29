@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Animated wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=200&section=header&text=Hi%20👋,%20I'm%20Min%20Seo&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=200&section=header&text=Hi%20👋,%20I'm%20Mao%20Mao&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <!-- Typing animation -->
 <a href="https://github.com/lee-min-seo-official">
