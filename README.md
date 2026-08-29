@@ -10,7 +10,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/lee-min-seo-official">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Building+WA Automation;Node.js+%7C+Express+%7C+MongoDB;Always+learning+something+new;&font=Fira+Code&center=true&width=500&height=45&color=22D3EE&vCenter=true&size=22" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Building+WA+utomation;Node.js+%7C+Express+%7C+MongoDB;Always+learning+something+new;&font=Fira+Code&center=true&width=500&height=45&color=22D3EE&vCenter=true&size=22" />
 </a>
 
 <!-- Social badges -->
